@@ -11,10 +11,40 @@
     },
     {
       "loai": "SDT",
-      "mau": ["\\b0\\d{9}\\b"],
-      "diem": 0.6,
-      "ngu_canh": ["số điện thoại", "sđt", "gọi", "liên hệ"],
+      "mau": ["(?<!\\d)(?:\\(?\\+84\\)?[ .-]?|0)[35789]\\d(?:[ .-]?\\d){7}(?!\\d)"],
+      "diem": 0.8,
+      "ngu_canh": [],
       "loai_tru": []
+    },
+    {
+      "loai": "CCCD",
+      "mau": ["(?<!\\d)\\d{12}(?!\\d)"],
+      "diem": 0.4,
+      "ngu_canh": ["cccd", "căn cước", "định danh"],
+      "loai_tru": ["khiếu nại"],
+      "kiem_tra": "ma_tinh_cccd"
+    },
+    {
+      "loai": "BIEN_SO",
+      "mau": ["(?<![A-Za-z0-9])\\d{2}[A-Z]{1,2}\\d?[ -]?(?:\\d{3}[ .]?\\d{2}|\\d{4,5})(?![A-Za-z0-9])"],
+      "diem": 0.9,
+      "ngu_canh": [],
+      "loai_tru": []
+    },
+    {
+      "loai": "STK",
+      "mau": ["(?<!\\d)\\d{9,14}(?!\\d)"],
+      "diem": 0.3,
+      "ngu_canh": ["số tài khoản", "stk", "tài khoản ngân hàng", "chuyển khoản"],
+      "loai_tru": ["mã giao dịch", "mã đơn hàng", "mã khiếu nại", "hotline"]
+    },
+    {
+      "loai": "THE",
+      "mau": ["(?<!\\d)(?:\\d{4}[ -]?){3}\\d{4}(?!\\d)"],
+      "diem": 0.4,
+      "ngu_canh": ["thẻ", "visa", "mastercard"],
+      "loai_tru": [],
+      "kiem_tra": "luhn"
     }
   ]
 }
