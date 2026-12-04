@@ -1,11 +1,11 @@
 tap_du_lieu,thoi_han_thang,tinh_tu,can_cu,khi_het_han,owner,ghi_chu
-anh_cccd_tai_xe,,cuoi_nam_tao,,,,
-anh_khuon_mat_tai_xe,,cuoi_nam_tao,,,,
-chat_ho_tro,,cuoi_nam_tao,,,,
-chung_tu_thanh_toan,,cuoi_nam_tao,,,,
-chuyen_di,,cuoi_nam_tao,,,,
-diem_gps_tho,,cuoi_nam_tao,,,,
-du_lieu_gsht,,cuoi_nam_tao,,,,
-ghi_am_tong_dai,,cuoi_nam_tao,,,,
-hinh_anh_lai_xe,,cuoi_nam_tao,,,,
-log_dang_nhap,,cuoi_nam_tao,,,,
+anh_cccd_tai_xe,24,cuoi_nam_tao,"Nghị định 356/2025/NĐ-CP, khoản 1 Điều 4, điểm i và đ (dữ liệu cá nhân nhạy cảm); mục đích: hồ sơ tài xế, chờ Pháp chế xác nhận",XOA,Trưởng khối Vận hành,"Chờ Pháp chế xác nhận. Lệnh giữ pháp lý năm 2020 đã hết hiệu lực 30/06/2025; xóa có biên bản nếu không còn căn cứ lưu khác. 24 tháng là giả định chính sách nội bộ, không phải thời hạn luật định"
+anh_khuon_mat_tai_xe,12,cuoi_nam_tao,"Nghị định 356/2025/NĐ-CP, khoản 1 Điều 4, điểm i và đ (dữ liệu sinh trắc học); mục đích: xác thực đăng nhập, chờ Pháp chế xác nhận",XOA,Trưởng khối Vận hành,Chờ Pháp chế xác nhận. Hết mục đích thì xóa ảnh và mẫu sinh trắc học
+chat_ho_tro,12,cuoi_nam_tao,"Mục đích: giải quyết khiếu nại, kiểm soát chất lượng; chờ Pháp chế xác nhận",AN_DANH,Trưởng khối Vận hành,Chờ Pháp chế xác nhận
+chung_tu_thanh_toan,120,cuoi_nam_tao,"Nghị định 174/2016/NĐ-CP, Điều 13: tối thiểu 10 năm",XOA,Trưởng khối Tài chính,Tiêu hủy theo quy trình kế toán
+chuyen_di,36,cuoi_nam_tao,"Nghị định 158/2024/NĐ-CP, Điều 7 khoản 6 và Điều 18 khoản 2 điểm c: tối thiểu 3 năm",XOA,Trưởng khối Vận hành,Hỏi Pháp chế ảnh hưởng của Nghị định 218/2026/NĐ-CP và 319/2026/NĐ-CP
+diem_gps_tho,3,cuoi_nam_tao,"Mục đích: điều tra lỗi định vị, đối soát. Dữ liệu từ app tài xế, không phải thiết bị GSHT nên không theo sàn của Thông tư 71/2024/TT-BCA",XOA,Trưởng khối Vận hành,Hạn 90 ngày; hết hạn thì xóa dữ liệu thô
+du_lieu_gsht,12,cuoi_nam_tao,"Thông tư 71/2024/TT-BCA, Điều 11 khoản 5: tối thiểu 1 năm",XOA,Trưởng khối Vận hành,Dữ liệu năm 2022 đang giữ pháp lý (vụ kiện tai nạn 8/2022); chưa xóa khi chưa xác minh tình trạng lệnh giữ
+ghi_am_tong_dai,6,cuoi_nam_tao,"Mục đích: kiểm soát chất lượng, giải quyết tranh chấp; chờ Pháp chế xác nhận",XOA,Trưởng khối Vận hành,Chờ Pháp chế xác nhận
+hinh_anh_lai_xe,3,cuoi_nam_tao,"Thông tư 71/2024/TT-BCA, Điều 11 khoản 5: tối thiểu 3 tháng",XOA,Trưởng khối Vận hành,
+log_dang_nhap,12,cuoi_nam_tao,"Nghị định 53/2022/NĐ-CP, Điều 27 khoản 3: tối thiểu 12 tháng; mục đích: kiểm soát truy cập hệ thống vận hành; chờ Pháp chế xác nhận áp dụng cho nhật ký đăng nhập nội bộ",XOA,Trưởng khối Vận hành,Chờ Pháp chế xác nhận. Xóa khi hết nghĩa vụ lưu trữ
