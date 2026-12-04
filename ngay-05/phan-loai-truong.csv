@@ -1,21 +1,21 @@
 bang,cot,lop,dlcn,can_cu,owner
-hanh_khach,ho_ten,,,,
-hanh_khach,so_dien_thoai,,,,
-hanh_khach,email,,,,
-hanh_khach,ngay_sinh,,,,
-hanh_khach,dong_y_tiep_thi,,,,
-chuyen_di,diem_don_vi_do_kinh_do,,,,
-chuyen_di,lich_su_chuyen,,,,
-chuyen_di,gia_cuoc_vnd,,,,
-thanh_toan,so_the_token,,,,
-thanh_toan,so_the_4_so_cuoi,,,,
-tai_xe,so_cccd,,,,
-tai_xe,anh_cccd,,,,
-tai_xe,anh_khuon_mat,,,,
-tai_xe,bien_so_xe,,,,
-tai_xe,so_tai_khoan_ngan_hang,,,,
-tai_xe,khai_bao_suc_khoe,,,,
-tai_xe,diem_danh_gia,,,,
-ho_tro,noi_dung_chat,,,,
-bao_cao,doanh_thu_theo_kenh_tuan,,,,
-cong_ty,bang_gia_cong_bo,,,,
+hanh_khach,ho_ten,MAT,co_ban,"Nghị định 356/2025/NĐ-CP, Điều 3 (họ, chữ đệm và tên khai sinh)",Trưởng bộ phận Chăm sóc khách hàng
+hanh_khach,so_dien_thoai,MAT,co_ban,"Nghị định 356/2025/NĐ-CP, Điều 3 (số điện thoại)",Trưởng bộ phận Chăm sóc khách hàng
+hanh_khach,email,MAT,co_ban,"Nghị định 356/2025/NĐ-CP, Điều 3 (thông tin liên hệ gắn với tài khoản cá nhân)",Trưởng bộ phận Chăm sóc khách hàng
+hanh_khach,ngay_sinh,MAT,co_ban,"Nghị định 356/2025/NĐ-CP, Điều 3 (ngày, tháng, năm sinh)",Trưởng bộ phận Chăm sóc khách hàng
+hanh_khach,dong_y_tiep_thi,NOI_BO,co_ban,"Nghị định 356/2025/NĐ-CP, Điều 3 (trạng thái đồng ý gắn với hồ sơ hành khách)",Trưởng bộ phận Marketing
+chuyen_di,diem_don_vi_do_kinh_do,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP, Điều 4 (dữ liệu vị trí cá nhân qua dịch vụ định vị)",Trưởng bộ phận Vận hành
+chuyen_di,lich_su_chuyen,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP, Điều 4 (lịch sử di chuyển và hành vi sử dụng dịch vụ trực tuyến)",Trưởng bộ phận Vận hành
+chuyen_di,gia_cuoc_vnd,NOI_BO,khong,Dữ liệu giao dịch đơn lẻ không định danh cá nhân,Trưởng bộ phận Tài chính - Kế toán
+thanh_toan,so_the_token,MAT,co_ban,"Nghị định 356/2025/NĐ-CP, Điều 3 (mã thay thế đã token hóa gắn với khách hàng)",Trưởng bộ phận Tài chính - Kế toán
+thanh_toan,so_the_4_so_cuoi,MAT,co_ban,"Nghị định 356/2025/NĐ-CP, Điều 3 (bốn số cuối thẻ gắn với phương thức thanh toán cá nhân)",Trưởng bộ phận Tài chính - Kế toán
+tai_xe,so_cccd,HAN_CHE,co_ban,"Nghị định 356/2025/NĐ-CP, Điều 3 (số định danh cá nhân); xếp HAN_CHE vì lộ gây thiệt hại lớn",Trưởng bộ phận Vận hành tài xế
+tai_xe,anh_cccd,HAN_CHE,co_ban,"Nghị định 356/2025/NĐ-CP, Điều 3 (hình ảnh cá nhân, số định danh); xếp HAN_CHE do rủi ro giả mạo eKYC",Trưởng bộ phận Vận hành tài xế
+tai_xe,anh_khuon_mat,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP, Điều 4 (dữ liệu sinh trắc học dùng đối chiếu đăng nhập)",Trưởng bộ phận Vận hành tài xế
+tai_xe,bien_so_xe,MAT,co_ban,"Nghị định 356/2025/NĐ-CP, Điều 3 (biển số xe gắn với cá nhân tài xế)",Trưởng bộ phận Vận hành tài xế
+tai_xe,so_tai_khoan_ngan_hang,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP, Điều 4 (thông tin tài khoản ngân hàng của cá nhân)",Trưởng bộ phận Tài chính - Kế toán
+tai_xe,khai_bao_suc_khoe,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP, Điều 4 (tình trạng sức khỏe của cá nhân)",Trưởng bộ phận Vận hành tài xế
+tai_xe,diem_danh_gia,NOI_BO,co_ban,"Nghị định 356/2025/NĐ-CP, Điều 3 (thông tin đánh giá gắn với tài xế xác định)",Trưởng bộ phận Vận hành tài xế
+ho_tro,noi_dung_chat,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP, Điều 3 & Điều 4 (hội thoại tự do có thể chứa SĐT, CCCD, STK, thẻ, địa chỉ)",Trưởng bộ phận Chăm sóc khách hàng
+bao_cao,doanh_thu_theo_kenh_tuan,NOI_BO,khong,Dữ liệu kinh doanh tổng hợp theo tuần không định danh cá nhân,Trưởng bộ phận Tài chính - Kế toán
+cong_ty,bang_gia_cong_bo,CONG_KHAI,khong,Thông tin công khai đã duyệt công bố trên website,Trưởng bộ phận Kinh doanh
