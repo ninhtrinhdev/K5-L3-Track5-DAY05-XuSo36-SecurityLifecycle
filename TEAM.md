@@ -30,7 +30,22 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON), **Ngư
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @ninhtrinhdev
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phụ trách bộ nhận diện PII và lịch lưu giữ; tổng hợp Charter, hoàn thiện phiếu Checkpoint 1 và chạy tự kiểm trước khi nộp.
+- Điều học được: Bộ nhận diện cần được đánh giá bằng precision/recall trên dữ liệu có nhãn; dữ liệu hết hạn vẫn phải được giữ khi còn legal hold.
+
+### @ZuyNoNguyen
+
+- Việc đã làm: Phụ trách ma trận truy cập và chính sách che dữ liệu theo người nhận.
+- Điều học được: Quyền truy cập cần kết hợp vai trò với điều kiện như ticket, ca làm và mục đích; token ổn định giúp nối bảng nhưng vẫn có thể liên kết dữ liệu.
+
+### @hoangngochieu10012000
+
+- Việc đã làm: Phụ trách phân loại 20 trường dữ liệu và ghi kết quả cùng kết luận Lab 5.
+- Điều học được: Lớp bảo mật nội bộ và loại dữ liệu cá nhân là hai cách phân loại khác nhau; mỗi trường cần owner nghiệp vụ và căn cứ phù hợp.
+
+### @buiquyanh9-ai
+
+- Việc đã làm: Hỗ trợ các phần Lab 5, tra cứu căn cứ pháp lý khi cần và soát chéo các tệp đã hoàn thành.
+- Điều học được: Lịch lưu giữ cần ghi rõ căn cứ, thời hạn và hành động khi hết hạn; cần phân biệt yêu cầu luật định với giả định chính sách nội bộ.

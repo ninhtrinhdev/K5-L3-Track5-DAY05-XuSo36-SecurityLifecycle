@@ -3,3 +3,4 @@ __pycache__/
 .env
 ket-qua/phat_hien_*.csv
 ket-qua/chat_dev_da_che.csv
+prompt(kopush)
