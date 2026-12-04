@@ -7,8 +7,8 @@
 
 | Lần chạy | Bộ nhận diện đã có | Precision | Recall | F1 | Báo nhầm đáng chú ý nhất |
 |---|---|---:|---:|---:|---|
-| Khởi đầu | EMAIL, SDT đơn giản | … | … | … | … |
-| Sau khi sửa | … | … | … | … | … |
+| Khởi đầu | EMAIL, SDT đơn giản | 1,00 | 0,14 | 0,25 | Không có (0 báo nhầm) |
+| Sau khi sửa | EMAIL, SDT, CCCD, BIEN_SO, STK, THE (6 loại bắt buộc đều F1 1,00; dòng Tổng gồm cả HO_TEN, DIA_CHI chưa làm) | 1,00 | 0,70 | 0,83 | Không có (0 báo nhầm) |
 
 - Bộ nhận diện nào khó nhất, vì sao: …
 - Một báo nhầm nhóm cố ý chấp nhận (và vì sao chấp nhận được): …
