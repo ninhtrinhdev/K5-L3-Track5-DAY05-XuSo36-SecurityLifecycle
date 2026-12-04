@@ -13,7 +13,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | 1 | ninhtrinhdev (nhóm trưởng) | | | Nhận diện PII (`nhan-dien.json`), Lịch lưu giữ (`lich-luu-giu.csv`), phiếu `capstone/checkpoint-1.md`, gom Charter, chạy labkit và đẩy `main` |
 | 2 | ZuyNoNguyen | | | Phân loại 20 trường (`phan-loai-truong.csv`), Che (`chinh-sach-che.json`) |
 | 3 | hoangngochieu10012000 | | | Ma trận truy cập (`ma-tran-truy-cap.csv`), ghi kết quả và Kết luận (`lab-5.md`) |
-| 4 | buiquyanh9-ai | | | Phần chung: hỗ trợ các bạn, soát chéo và đối chiếu luật |
+| 4 | buiquyanh9-ai | | | Việc phụ, không chặn ai: tra cứu văn bản luật khi được hỏi, soát chéo file đã xong, ghi chép |
 
 ## Vai trong ba chu trình và Lab 5
 
